@@ -1,4 +1,4 @@
-print("Welcome to the Enrollment System")
+print("Welcome to the Enrollment System!")
 
 name = input("Full Name: ")
 address = input("Address: ")
